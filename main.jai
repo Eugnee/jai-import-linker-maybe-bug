@@ -1,6 +1,6 @@
 #import "custom_module";
 // sometimes this Basic import break compilation.
-// but look like it depends on time of compilation
+// but looks like it flickering race condition
 #import "Basic";
 
 main :: () {}
